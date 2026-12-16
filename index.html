@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宠物精灵进化图鉴</title>
+<meta name="claude:search" content="一份原创宠物精灵进化图鉴，展示火、水、草三条进化线，每条线从幼年态、青年态长到成熟态。全部角色用手写 SVG 矢量插画绘制，配有名字、身高体重和简短介绍。类似怪兽收集类游戏的图鉴页。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#110d0b);--ink:light-dark(#2a1c14,#f4ebe4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.nm{font-family:"ZCOOL KuaiLe","Noto Sans SC",system-ui,sans-serif;font-weight:400;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header h1{font-size:clamp(34px,5vw,52px)}
+header p{margin:12px 0 0;max-width:62ch;font-size:17px}
+header small{display:block;margin-top:6px;font-size:14px;opacity:.75}
+.sp{background:var(--f);color:var(--k)}
+.fire{--f:light-dark(#ffe0c7,#26120b);--k:light-dark(#3a1a0e,#ffe9dc);--c:light-dark(#fff5ec,#371b10);--a:#e5531d;--g:light-dark(#ffc699,#5c2a12)}
+.water{--f:light-dark(#cfeafa,#0a1c2a);--k:light-dark(#0f2c45,#e1f3ff);--c:light-dark(#f0f9ff,#10293d);--a:#1b78c2;--g:light-dark(#a9dcf6,#174466)}
+.grass{--f:light-dark(#ddefc8,#111e0c);--k:light-dark(#1f3415,#e9f6dd);--c:light-dark(#f6fbee,#1a2e13);--a:#3d8a26;--g:light-dark(#c4e59e,#2b4a1b)}
+.hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin-bottom:22px}
+.hd h2{font-size:clamp(34px,4.4vw,48px)}
+.tag{background:var(--a);color:#fff;border-radius:99px;padding:2px 14px;font-size:15px;font-weight:700}
+.hd p{flex-basis:100%;margin:0;max-width:66ch}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 36px minmax(0,1fr) 36px minmax(0,1fr);align-items:center;gap:6px}
+figure{margin:0;background:var(--c);border-radius:22px;overflow:hidden;height:100%;display:flex;flex-direction:column}
+.pic{background:radial-gradient(ellipse 60% 55% at 50% 62%,var(--g),transparent 72%)}
+.pic svg{display:block;width:100%;height:auto}
+figcaption{padding:4px 18px 18px}
+.lv{display:inline-block;font-size:13px;font-weight:700;color:var(--a);border:2px solid var(--a);border-radius:8px;padding:0 8px}
+.nm{font-size:30px;margin:8px 0 2px}
+.st{font-size:14px;opacity:.8;margin:0}
+figcaption p{margin:8px 0 0;font-size:15px}
+.ar{color:var(--a);display:grid;place-items:center}
+.ar svg{width:30px;height:30px}
+footer{font-size:14px}
+footer p{margin:0;opacity:.75}
+svg .o{fill:none;stroke:var(--ol);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+svg .s{stroke:var(--ol);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+svg .t{fill:none;stroke:var(--ol);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+@media(max-width:820px){.row{grid-template-columns:minmax(0,1fr);gap:4px}.ar svg{transform:rotate(90deg)}figure{max-width:460px;width:100%;margin-inline:auto}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <h1>宠物精灵进化图鉴</h1>
+  <p>三条原创进化线，每只精灵都从幼年态长到青年态，再长成成熟态。体型、配色和元素特征会随着成长一起变化。</p>
+  <small>全部角色为原创设计，由 Claude 直接手写 SVG 矢量代码绘制，没有使用图片素材或图像生成模型。</small>
+ </div>
+</header>
+
+<!-- ======================= 火：烬狐 ======================= -->
+<section class="band sp fire">
+ <div class="wrap">
+  <div class="hd"><h2>烬狐</h2><span class="tag">火属性</span>
+   <p>住在火山脚下温泉边的狐狸。尾巴里藏着一颗不会熄灭的火种，火种随年龄长大，最后会在颈间燃成一圈火鬃。</p></div>
+  <div class="row">
+
+   <figure>
+    <div class="pic">
+<svg viewBox="0 0 320 300" style="--ol:#4a2317" role="img" aria-label="烬团：圆滚滚的幼年小火狐，坐着，尾尖有一簇小火苗">
+<defs>
+<path id="fbH" d="M160,98 C198,98 218,122 218,150 C230,156 230,170 216,174 C208,192 186,202 160,202 C134,202 112,192 104,174 C90,170 90,156 102,150 C102,122 122,98 160,98 Z"/>
+<clipPath id="fbHc"><use href="#fbH"/></clipPath>
+<path id="fbB" d="M128,274 C118,246 128,212 160,210 C192,212 202,246 192,274 Z"/>
+<clipPath id="fbBc"><use href="#fbB"/></clipPath>
+<path id="fbE1" d="M112,128 C104,100 104,74 112,56 C132,64 150,82 156,106 Z"/>
+<path id="fbE2" d="M208,128 C216,100 216,74 208,56 C188,64 170,82 164,106 Z"/>
+<clipPath id="fbEc"><use href="#fbE1"/><use href="#fbE2"/></clipPath>
+<path id="fbT" d="M184,266 C212,270 236,254 240,228 C242,214 238,204 232,198 C226,214 218,228 204,236 C196,240 188,242 182,242 Z"/>
+<clipPath id="fbTc"><use href="#fbT"/></clipPath>
+</defs>
+<ellipse cx="160" cy="277" rx="62" ry="8" fill="#3a1a10" opacity=".18"/>
+<g transform="translate(160 276) scale(.8) translate(-160 -276)">
+ <use href="#fbT" fill="#d9632b"/>
+ <g clip-path="url(#fbTc)"><ellipse cx="204" cy="236" rx="40" ry="22" fill="#f5893a"/></g>
+ <use href="#fbT" class="o"/>
+ <path class="s" fill="#ff6a1f" d="M222,210 C214,194 222,182 226,166 C231,176 236,175 238,162 C247,176 252,194 246,206 C241,215 228,217 222,210 Z"/>
+ <path fill="#ffd23f" d="M228,206 C225,196 230,189 233,181 C237,189 242,196 240,204 C238,209 231,210 228,206 Z"/>
+ <use href="#fbB" fill="#d9632b"/>
+ <g clip-path="url(#fbBc)"><ellipse cx="150" cy="236" rx="42" ry="42" fill="#f5893a"/><path fill="#fff3e0" d="M146,276 C140,254 146,232 160,230 C174,232 180,254 174,276 Z"/></g>
+ <use href="#fbB" class="o"/>
+ <ellipse class="s" cx="146" cy="270" rx="13" ry="8" fill="#fff3e0"/>
+ <ellipse class="s" cx="174" cy="270" rx="13" ry="8" fill="#fff3e0"/>
+ <path class="t" d="M143,266v5M149,266v5M171,266v5M177,266v5"/>
+ <use href="#fbE1" fill="#f5893a"/><use href="#fbE2" fill="#f5893a"/>
+ <g clip-path="url(#fbEc)">
+  <path fill="#ffd2b0" d="M120,122 C114,102 115,86 119,76 C131,84 141,96 147,110 Z"/>
+  <path fill="#ffd2b0" d="M200,122 C206,102 205,86 201,76 C189,84 179,96 173,110 Z"/>
+  <circle cx="110" cy="54" r="15" fill="#6b3020"/><circle cx="210" cy="54" r="15" fill="#6b3020"/>
+ </g>
+ <use href="#fbE1" class="o"/><use href="#fbE2" class="o"/>
+ <use href="#fbH" fill="#d9632b"/>
+ <g clip-path="url(#fbHc)">
+  <ellipse cx="152" cy="142" rx="64" ry="54" fill="#f5893a"/>
+  <ellipse cx="128" cy="118" rx="20" ry="8" transform="rotate(-30 128 118)" fill="#ffb877"/>
+  <path fill="#fff3e0" d="M106,174 C124,166 146,168 160,178 C174,168 196,166 214,174 C206,192 186,204 160,204 C134,204 114,192 106,174 Z"/>
+ </g>
+ <use href="#fbH" class="o"/>
+ <path fill="#ffc93a" d="M160,110 C166,118 169,125 165,132 C163,136 157,136 155,132 C151,125 154,118 160,110 Z"/>
+ <ellipse cx="136" cy="150" rx="11" ry="13" fill="#2a1610"/>
+ <ellipse cx="136" cy="157" rx="7" ry="4.5" fill="#9a4a1c"/>
+ <circle cx="131.5" cy="144.5" r="4.5" fill="#fff"/><circle cx="140" cy="156" r="2" fill="#fff"/>
+ <ellipse cx="184" cy="150" rx="11" ry="13" fill="#2a1610"/>
+ <ellipse cx="184" cy="157" rx="7" ry="4.5" fill="#9a4a1c"/>
+ <circle cx="179.5" cy="144.5" r="4.5" fill="#fff"/><circle cx="188" cy="156" r="2" fill="#fff"/>
+ <ellipse cx="118" cy="177" rx="9" ry="4.5" fill="#ff5a4a" opacity=".35"/>
+ <ellipse cx="202" cy="177" rx="9" ry="4.5" fill="#ff5a4a" opacity=".35"/>
+ <path fill="#2a1610" d="M153,174 Q160,169 167,174 Q164,181 160,182 Q156,181 153,174 Z"/>
+ <path class="t" d="M160,182V187M151,187 Q155.5,192 160,187 Q164.5,192 169,187"/>
+</g>
+<circle cx="252" cy="132" r="3.5" fill="#ffb21f"/><circle cx="268" cy="160" r="2.5" fill="#ff7a1f"/><circle cx="238" cy="114" r="2" fill="#ffd23f"/>
+</svg>
+    </div>
+    <figcaption><span class="lv">幼年态 · Lv.1</span><h3 class="nm">烬团</h3><p class="st">身高 0.3 m · 体重 3.2 kg</p>
+     <p>尾尖只有一簇豆大的火苗，一激动就会噗地变大。睡觉时会把尾巴抱在怀里取暖。</p></figcaption>
+   </figure>
+
+   <div class="ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+   <figure>
+    <div class="pic">
+<svg viewBox="0 0 320 300" style="--ol:#4a2317" role="img" aria-label="焰尾：身形修长的青年火狐，四脚站立，耳尖和尾巴燃着火焰">
+<defs>
+<path id="ftB" d="M132,198 C134,176 160,168 190,170 C218,172 236,186 236,206 C236,226 218,236 192,236 C166,238 148,234 138,226 C132,220 131,208 132,198 Z"/>
+<clipPath id="ftBc"><use href="#ftB"/></clipPath>
+<path id="ftL1" d="M138,214 C136,236 134,254 134,266 C134,276 150,276 150,268 L156,224 Z"/>
+<path id="ftL2" d="M156,222 L156,266 C156,274 170,274 168,266 L170,224 Z"/>
+<path id="ftL3" d="M196,200 C224,198 236,220 228,240 C226,248 224,256 224,266 C224,276 208,276 208,266 L208,248 C196,242 188,222 196,200 Z"/>
+<path id="ftL4" d="M222,222 C236,232 240,250 238,266 C238,274 226,276 226,268 L222,244 Z"/>
+<clipPath id="ftS"><rect x="0" y="248" width="320" height="60"/></clipPath>
+<path id="ftT" d="M228,194 C252,192 266,172 266,146 C266,132 262,120 256,112 C276,116 292,138 290,164 C288,192 266,212 234,216 Z"/>
+<clipPath id="ftTc"><use href="#ftT"/></clipPath>
+<path id="ftH" d="M100,102 C116,88 146,90 158,106 C166,116 166,128 162,136 L176,144 L162,148 L170,158 L150,156 C142,162 130,166 120,164 C108,166 94,164 86,158 C80,154 80,148 86,146 C92,144 94,140 94,134 C90,124 92,110 100,102 Z"/>
+<clipPath id="ftHc"><use href="#ftH"/></clipPath>
+<path id="ftE1" d="M98,108 C92,88 94,68 100,52 C114,64 122,82 124,100 Z"/>
+<path id="ftE2" d="M138,100 C142,80 150,64 160,50 C170,68 170,92 160,112 Z"/>
+<clipPath id="ftEc"><use href="#ftE1"/><use href="#ftE2"/></clipPath>
+</defs>
+<ellipse cx="184" cy="277" rx="78" ry="8" fill="#3a1a10" opacity=".18"/>
+<g transform="translate(170 276) scale(.9) translate(-170 -276)">
+ <use href="#ftL2" fill="#c8562a"/><use href="#ftL2" fill="#4a2015" clip-path="url(#ftS)"/><use href="#ftL2" class="o"/>
+ <use href="#ftL4" fill="#c8562a"/><use href="#ftL4" fill="#4a2015" clip-path="url(#ftS)"/><use href="#ftL4" class="o"/>
+ <use href="#ftT" fill="#d9632b"/>
+ <g clip-path="url(#ftTc)"><ellipse cx="256" cy="170" rx="22" ry="50" fill="#f5893a"/><ellipse cx="270" cy="122" rx="22" ry="14" fill="#fff3e0"/></g>
+ <use href="#ftT" class="o"/>
+ <path class="s" fill="#ff5a1f" d="M250,130 C238,110 248,92 252,72 C258,84 264,86 268,74 C272,90 280,92 284,74 C298,94 300,118 290,132 C280,146 258,146 250,130 Z"/>
+ <path fill="#ffa21f" d="M258,128 C252,114 258,104 262,92 C266,102 272,102 276,92 C284,106 288,120 282,130 C276,138 262,138 258,128 Z"/>
+ <path fill="#ffe14d" d="M264,128 C262,120 266,114 268,106 C272,114 278,120 276,128 C274,133 266,134 264,128 Z"/>
+ <path class="s" fill="#f5893a" d="M116,150 C120,170 126,188 134,200 L164,186 C158,168 152,150 146,138 Z"/>
+ <use href="#ftB" fill="#d9632b"/>
+ <g clip-path="url(#ftBc)"><ellipse cx="176" cy="188" rx="64" ry="30" fill="#f5893a"/><ellipse cx="190" cy="242" rx="50" ry="14" fill="#fff3e0"/></g>
+ <use href="#ftB" class="o"/>
+ <use href="#ftL3" fill="#f5893a"/><use href="#ftL3" fill="#5a2418" clip-path="url(#ftS)"/><use href="#ftL3" class="o"/>
+ <use href="#ftL1" fill="#f5893a"/><use href="#ftL1" fill="#5a2418" clip-path="url(#ftS)"/><use href="#ftL1" class="o"/>
+ <path class="s" fill="#fff3e0" d="M134,170 C122,186 120,206 128,222 L134,216 L137,228 L144,220 L150,228 C158,212 160,192 154,176 Z"/>
+ <use href="#ftE1" fill="#f5893a"/><use href="#ftE2" fill="#f5893a"/>
+ <g clip-path="url(#ftEc)">
+  <path fill="#ffd2b0" d="M102,100 C98,86 99,74 102,64 C110,72 116,84 118,96 Z"/>
+  <path fill="#ffd2b0" d="M144,98 C147,84 152,72 158,62 C163,76 162,90 158,104 Z"/>
+  <circle cx="100" cy="52" r="12" fill="#5a2418"/><circle cx="160" cy="50" r="12" fill="#5a2418"/>
+ </g>
+ <use href="#ftE1" class="o"/><use href="#ftE2" class="o"/>
+ <g transform="translate(0 5)"><path fill="#ff8a1f" d="M95,54 C91,44 97,38 100,28 C104,36 109,40 107,50 C105,56 98,58 95,54 Z"/>
+ <path fill="#ffe14d" d="M98,51 C97,46 100,43 101,39 C103,43 105,46 104,50 Z"/>
+ <path fill="#ff8a1f" d="M155,52 C151,42 158,36 162,24 C166,34 170,38 168,48 C166,54 158,56 155,52 Z"/>
+ <path fill="#ffe14d" d="M159,49 C158,44 161,40 162,35 C165,40 166,44 165,48 Z"/></g>
+ <use href="#ftH" fill="#d9632b"/>
+ <g clip-path="url(#ftHc)">
+  <ellipse cx="120" cy="116" rx="50" ry="34" fill="#f5893a"/>
+  <ellipse cx="108" cy="100" rx="16" ry="6" transform="rotate(-20 108 100)" fill="#ffb877"/>
+  <path fill="#fff3e0" d="M80,150 C96,148 112,146 124,150 C134,154 142,158 152,154 L176,144 L162,148 L170,158 L150,156 C140,166 126,170 112,168 C100,168 88,164 80,156 Z"/>
+ </g>
+ <use href="#ftH" class="o"/>
+ <path fill="#ffc93a" d="M120,98 C126,104 128,112 124,117 C121,120 116,118 116,113 C116,107 118,103 120,98 Z"/>
+ <path fill="#ffb21f" d="M126,123 C129,113 143,112 148,121 C144,131 131,133 126,123 Z"/>
+ <ellipse cx="137.5" cy="122" rx="3.6" ry="7.5" fill="#2a1610"/><circle cx="141" cy="118" r="2.6" fill="#fff"/>
+ <path class="t" d="M126,123 C129,113 143,112 148,121 C144,131 131,133 126,123 Z"/>
+ <path class="o" d="M125,122 C129,111 143,109 150,119"/>
+ <path fill="#ffb21f" d="M98,121 C100,113 110,112 114,119 C111,127 102,129 98,121 Z"/>
+ <ellipse cx="106.5" cy="120.5" rx="2.8" ry="6" fill="#2a1610"/><circle cx="109" cy="117" r="2" fill="#fff"/>
+ <path class="t" d="M98,121 C100,113 110,112 114,119 C111,127 102,129 98,121 Z"/>
+ <path class="o" d="M97,120 C100,111 110,109 116,117"/>
+ <ellipse cx="84" cy="150" rx="6" ry="4.5" fill="#2a1610"/>
+ <path class="t" d="M90,158 C98,162 106,162 112,158"/>
+</g>
+<circle cx="296" cy="70" r="3.5" fill="#ffb21f"/><circle cx="246" cy="66" r="2.5" fill="#ff7a1f"/><circle cx="300" cy="104" r="2" fill="#ffd23f"/><circle cx="72" cy="40" r="2.5" fill="#ffb21f"/>
+</svg>
+    </div>
+    <figcaption><span class="lv">青年态 · Lv.18</span><h3 class="nm">焰尾</h3><p class="st">身高 0.7 m · 体重 11 kg</p>
+     <p>耳尖开始冒出火星，尾火能烤熟一颗栗子。好奇心旺盛，最爱追着萤火虫跑。</p></figcaption>
+   </figure>
+
+   <div class="ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+   <figure>
+    <div class="pic">
+<svg viewBox="0 0 320 300" style="--ol:#3e1a10" role="img" aria-label="炽冕：成熟的火狐，颈间燃着一圈火鬃，额前有火焰冠，尾巴是熊熊火炬">
+<defs>
+<path id="faB" d="M124,184 C128,160 158,150 192,152 C226,154 248,170 248,192 C248,214 228,226 196,226 C166,228 144,224 132,214 C124,206 122,194 124,184 Z"/>
+<clipPath id="faBc"><use href="#faB"/></clipPath>
+<path id="faL1" d="M128,200 C126,226 124,250 124,266 C124,277 142,277 142,268 L150,212 Z"/>
+<path id="faL2" d="M150,208 L152,266 C152,275 167,275 166,266 L166,212 Z"/>
+<path id="faL3" d="M204,180 C236,178 250,204 240,228 C236,238 234,254 234,266 C234,277 216,277 216,266 L216,240 C200,232 194,204 204,180 Z"/>
+<path id="faL4" d="M234,206 C250,218 254,240 250,266 C250,275 237,276 237,268 L232,232 Z"/>
+<clipPath id="faS"><rect x="0" y="246" width="320" height="60"/></clipPath>
+<clipPath id="faS2"><rect x="0" y="242" width="320" height="5"/></clipPath>
+<path id="faT" d="M240,178 C266,172 278,148 276,118 C275,100 268,88 262,80 C290,84 312,114 308,148 C304,184 276,202 244,206 Z"/>
+<clipPath id="faTc"><use href="#faT"/></clipPath>
+<path id="faM" d="M134,106 Q138,90 161,67 Q156,104 150,112 Q160,105 183,93 Q168,126 161,129 Q180,126 207,123 Q175,153 164,152 Q176,158 193,161 Q163,178 157,172 Q169,189 180,198 Q146,196 142,184 Q143,199 144,200 Q123,193 126,184 Q117,200 110,195 Q103,180 111,172 Q100,177 97,160 Q97,153 104,152 Q88,149 85,124 Q97,125 107,129 Q96,120 103,92 Q113,105 118,112 Q113,97 128,69 Q134,96 134,106 Z"/>
+<radialGradient id="faMg" cx="134" cy="146" r="78" gradientUnits="userSpaceOnUse"><stop offset=".3" stop-color="#ffd23f"/><stop offset=".75" stop-color="#ff7a1f"/><stop offset="1" stop-color="#ff3d1c"/></radialGradient>
+<path id="faH" d="M88,72 C104,58 136,60 148,76 C156,86 156,98 152,106 C146,118 134,126 120,128 C106,132 88,134 74,130 C66,128 64,120 70,116 C76,114 80,110 82,104 C78,94 80,80 88,72 Z"/>
+<clipPath id="faHc"><use href="#faH"/></clipPath>
+<path id="faE1" d="M86,78 C80,58 82,38 88,22 C104,34 112,54 112,72 Z"/>
+<path id="faE2" d="M128,70 C132,50 140,34 150,20 C160,40 160,64 150,84 Z"/>
+<clipPath id="faEc"><use href="#faE1"/><use href="#faE2"/></clipPath>
+</defs>
+<ellipse cx="186" cy="277" rx="86" ry="9" fill="#3a1a10" opacity=".2"/>
+<g transform="translate(180 276) scale(.9) translate(-180 -276)">
+ <use href="#faL2" fill="#b8461f"/><use href="#faL2" fill="#3e1810" clip-path="url(#faS)"/><use href="#faL2" fill="#ffc93a" clip-path="url(#faS2)"/><use href="#faL2" class="o"/>
+ <use href="#faL4" fill="#b8461f"/><use href="#faL4" fill="#3e1810" clip-path="url(#faS)"/><use href="#faL4" fill="#ffc93a" clip-path="url(#faS2)"/><use href="#faL4" class="o"/>
+ <use href="#faT" fill="#b8461f"/>
+ <g clip-path="url(#faTc)">
+  <ellipse cx="268" cy="150" rx="24" ry="60" fill="#e8692a"/>
+  <ellipse cx="282" cy="92" rx="26" ry="16" fill="#fff0dc"/>
+  <path d="M262,170 C272,152 276,132 272,110 M288,176 C298,158 302,136 296,112" fill="none" stroke="#ff9a52" stroke-width="4" stroke-linecap="round"/>
+ </g>
+ <use href="#faT" class="o"/>
+ <path class="s" fill="#ff4a1c" d="M256,100 C244,80 254,60 258,38 C264,52 270,54 274,40 C278,54 286,50 288,30 C302,50 314,74 306,98 C298,118 266,120 256,100 Z"/>
+ <path fill="#ff9a1f" d="M264,98 C258,84 264,72 268,58 C272,68 278,68 282,58 C292,74 298,90 292,102 C286,112 270,112 264,98 Z"/>
+ <path fill="#ffe66a" d="M272,98 C270,90 274,84 276,76 C280,84 286,90 284,98 C282,104 274,105 272,98 Z"/>
+ <path class="s" fill="#e8692a" d="M100,112 C106,138 112,164 124,188 L166,172 C156,148 146,126 140,108 Z"/>
+ <use href="#faB" fill="#b8461f"/>
+ <g clip-path="url(#faBc)"><ellipse cx="180" cy="172" rx="70" ry="30" fill="#e8692a"/><ellipse cx="196" cy="232" rx="56" ry="14" fill="#fff0dc"/><path d="M186,162 C196,158 206,158 214,162" fill="none" stroke="#ffc93a" stroke-width="3.5" stroke-linecap="round"/></g>
+ <use href="#faB" class="o"/>
+ <use href="#faL3" fill="#e8692a"/><use href="#faL3" fill="#4a1c12" clip-path="url(#faS)"/><use href="#faL3" fill="#ffc93a" clip-path="url(#faS2)"/><use href="#faL3" class="o"/>
+ <use href="#faL1" fill="#e8692a"/><use href="#faL1" fill="#4a1c12" clip-path="url(#faS)"/><use href="#faL1" fill="#ffc93a" clip-path="url(#faS2)"/><use href="#faL1" class="o"/>
+ <use href="#faM" fill="url(#faMg)" class="s"/>
+ <use href="#faM" fill="#ffd23f" transform="translate(134 146) scale(.66) translate(-134 -146)"/>
+ <use href="#faM" fill="#fff2a8" transform="translate(134 146) scale(.38) translate(-134 -146)"/>
+ <use href="#faE1" fill="#e8692a"/><use href="#faE2" fill="#e8692a"/>
+ <g clip-path="url(#faEc)">
+  <path fill="#ffcfa8" d="M90,70 C86,56 87,44 90,34 C99,44 104,56 106,68 Z"/>
+  <path fill="#ffcfa8" d="M134,66 C137,52 142,42 148,32 C153,46 152,60 148,74 Z"/>
+  <circle cx="88" cy="22" r="12" fill="#3e1810"/><circle cx="150" cy="20" r="12" fill="#3e1810"/>
+ </g>
+ <use href="#faE1" class="o"/><use href="#faE2" class="o"/>
+ <g transform="translate(0 7)"><path fill="#ff7a1f" d="M82,24 C78,14 85,8 88,-2 C92,6 98,10 96,20 C94,27 85,29 82,24 Z"/><path fill="#ffe14d" d="M86,22 C85,17 88,13 89,8 C92,13 93,17 92,21 Z"/>
+ <path fill="#ff7a1f" d="M144,22 C140,12 148,6 152,-4 C156,6 161,10 159,20 C157,27 147,29 144,22 Z"/><path fill="#ffe14d" d="M149,20 C148,15 151,11 152,6 C155,11 156,15 155,19 Z"/></g>
+ <g transform="translate(114 72) scale(.72) translate(-114 -72)"><path class="s" fill="#ff6a1f" d="M104,72 C96,56 104,42 108,26 C113,36 117,36 119,26 C128,40 132,58 124,70 C119,78 108,78 104,72 Z"/>
+ <path fill="#ffe14d" d="M109,70 C106,62 110,56 112,48 C115,56 120,62 118,70 C116,74 111,74 109,70 Z"/></g>
+ <use href="#faH" fill="#b8461f"/>
+ <g clip-path="url(#faHc)">
+  <ellipse cx="110" cy="90" rx="50" ry="34" fill="#e8692a"/>
+  <ellipse cx="98" cy="74" rx="16" ry="6" transform="rotate(-20 98 74)" fill="#ff9a52"/>
+  <path fill="#fff0dc" d="M60,120 C80,116 100,114 116,118 C128,122 138,124 150,118 C142,130 124,136 104,136 C86,136 70,132 60,124 Z"/>
+ </g>
+ <use href="#faH" class="o"/>
+ <path fill="#ffc93a" d="M112,78 C117,84 118,92 114,96 C111,98 107,96 107,92 C107,86 109,82 112,78 Z"/>
+ <path fill="#ffb21f" d="M118,93 C122,83 137,81 143,90 C139,100 124,102 118,93 Z"/>
+ <ellipse cx="130.5" cy="91.5" rx="3.4" ry="7.5" fill="#2a1610"/><circle cx="134" cy="88" r="2.4" fill="#fff"/>
+ <path class="t" d="M118,93 C122,83 137,81 143,90 C139,100 124,102 118,93 Z"/>
+ <path class="o" d="M116,92 C121,80 138,78 146,88"/>
+ <path fill="#ffb21f" d="M88,90 C90,82 100,80 105,88 C102,96 93,98 88,90 Z"/>
+ <ellipse cx="96.5" cy="89" rx="2.6" ry="6" fill="#2a1610"/><circle cx="99" cy="86" r="1.8" fill="#fff"/>
+ <path class="t" d="M88,90 C90,82 100,80 105,88 C102,96 93,98 88,90 Z"/>
+ <path class="o" d="M87,89 C90,80 101,78 107,86"/>
+ <ellipse cx="66" cy="119" rx="6" ry="4.5" fill="#2a1610"/>
+ <path class="t" d="M72,128 C82,132 92,132 100,128"/>
+</g>
+<circle cx="230" cy="40" r="3" fill="#ffb21f"/><circle cx="312" cy="128" r="2.5" fill="#ff7a1f"/><circle cx="56" cy="40" r="3" fill="#ffd23f"/><circle cx="214" cy="80" r="2" fill="#ff7a1f"/>
+</svg>
+    </div>
+    <figcaption><span class="lv">成熟态 · Lv.36</span><h3 class="nm">炽冕</h3><p class="st">身高 1.2 m · 体重 32 kg</p>
+     <p>颈间燃起一圈火鬃，额前的火冠是族群首领的标志。奔跑时会在身后留下一道暖光。</p></figcaption>
+   </figure>
+
+  </div>
+ </div>
+</section>
+
+<!-- ======================= 水：泡獭 ======================= -->
+<section class="band sp water">
+ <div class="wrap">
+  <div class="hd"><h2>泡獭</h2><span class="tag">水属性</span>
+   <p>生活在清澈溪流里的水獭。会把情绪吐成泡泡，长大后学会操控水流，成年个体背后会流动着一道活水鬃毛。</p></div>
+  <div class="row">
+
+   <figure>
+    <div class="pic">
+<svg viewBox="0 0 320 300" style="--ol:#173456" role="img" aria-label="泡泡：胖乎乎的幼年水獭，抱着一颗透明泡泡，头顶有浪花卷毛">
+<defs>
+<path id="obH" d="M160,100 C202,100 222,128 220,158 C218,188 194,206 160,206 C126,206 102,188 100,158 C98,128 118,100 160,100 Z"/>
+<clipPath id="obHc"><use href="#obH"/></clipPath>
+<path id="obB" d="M120,272 C108,240 124,204 160,202 C196,204 212,240 200,272 Z"/>
+<clipPath id="obBc"><use href="#obB"/></clipPath>
+<path id="obT" d="M192,262 C214,268 240,264 252,250 C256,244 254,236 246,238 C232,246 214,248 194,244 Z"/>
+<radialGradient id="obBub" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".45" stop-color="#d8f3ff" stop-opacity=".55"/><stop offset="1" stop-color="#6cc0ee" stop-opacity=".7"/></radialGradient>
+</defs>
+<ellipse cx="166" cy="277" rx="74" ry="8" fill="#0f2c45" opacity=".16"/>
+<g transform="translate(160 276) scale(.8) translate(-160 -276)">
+ <use href="#obT" fill="#3279b3" class="s"/>
+ <path d="M206,252 C222,254 236,250 246,244" fill="none" stroke="#4fa3d9" stroke-width="4" stroke-linecap="round"/>
+ <use href="#obB" fill="#3279b3"/>
+ <g clip-path="url(#obBc)"><ellipse cx="152" cy="232" rx="46" ry="44" fill="#4fa3d9"/><ellipse cx="160" cy="254" rx="30" ry="30" fill="#eaf7ff"/></g>
+ <use href="#obB" class="o"/>
+ <ellipse class="s" cx="138" cy="271" rx="17" ry="7" fill="#4fa3d9"/>
+ <ellipse class="s" cx="182" cy="271" rx="17" ry="7" fill="#4fa3d9"/>
+ <path class="t" d="M132,268v4M140,268v4M178,268v4M186,268v4"/>
+ <circle cx="160" cy="238" r="21" fill="url(#obBub)" stroke="#2f86c4" stroke-width="2.5"/>
+ <path d="M147,232 A14,14 0 0 1 157,224" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+ <ellipse class="s" cx="139" cy="241" rx="9" ry="8" fill="#4fa3d9"/>
+ <ellipse class="s" cx="181" cy="241" rx="9" ry="8" fill="#4fa3d9"/>
+ <circle class="s" cx="112" cy="122" r="14" fill="#3e8fc8"/><circle cx="113" cy="123" r="7" fill="#ff9e96"/>
+ <circle class="s" cx="208" cy="122" r="14" fill="#3e8fc8"/><circle cx="207" cy="123" r="7" fill="#ff9e96"/>
+ <path class="s" fill="#4fa3d9" d="M146,106 C140,88 154,72 174,74 C188,76 192,92 182,96 C174,98 170,90 176,86 C166,84 158,92 164,106 Z"/>
+ <use href="#obH" fill="#3279b3"/>
+ <g clip-path="url(#obHc)">
+  <ellipse cx="152" cy="146" rx="64" ry="54" fill="#4fa3d9"/>
+  <ellipse cx="128" cy="120" rx="20" ry="8" transform="rotate(-25 128 120)" fill="#8fd0f5"/>
+ </g>
+ <use href="#obH" class="o"/>
+ <path class="s" fill="#eaf7ff" d="M132,172 C132,160 146,156 160,161 C174,156 188,160 188,172 C188,186 174,192 160,187 C146,192 132,186 132,172 Z"/>
+ <ellipse cx="130" cy="146" rx="10" ry="12" fill="#10243d"/><ellipse cx="130" cy="152" rx="6.5" ry="4.5" fill="#2f7fc0"/>
+ <circle cx="126" cy="141" r="4.2" fill="#fff"/><circle cx="134" cy="152" r="1.8" fill="#fff"/>
+ <ellipse cx="190" cy="146" rx="10" ry="12" fill="#10243d"/><ellipse cx="190" cy="152" rx="6.5" ry="4.5" fill="#2f7fc0"/>
+ <circle cx="186" cy="141" r="4.2" fill="#fff"/><circle cx="194" cy="152" r="1.8" fill="#fff"/>
+ <ellipse cx="113" cy="170" rx="8" ry="4" fill="#ff7f86" opacity=".4"/><ellipse cx="207" cy="170" rx="8" ry="4" fill="#ff7f86" opacity=".4"/>
+ <path fill="#173456" d="M151,163 Q160,157 169,163 Q166,171 160,172 Q154,171 151,163 Z"/>
+ <path class="t" d="M160,172V177M152,178 Q156,183 160,177 Q164,183 168,178"/>
+ <circle cx="146" cy="174" r="1.6" fill="#173456"/><circle cx="149" cy="180" r="1.6" fill="#173456"/><circle cx="174" cy="174" r="1.6" fill="#173456"/><circle cx="171" cy="180" r="1.6" fill="#173456"/>
+ <path class="t" stroke-width="2" d="M128,170 L108,165 M128,177 L109,181 M192,170 L212,165 M192,177 L211,181"/>
+</g>
+<g fill="url(#obBub)" stroke="#2f86c4" stroke-width="2"><circle cx="232" cy="120" r="10"/><circle cx="254" cy="94" r="6"/><circle cx="84" cy="150" r="7"/></g>
+<g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M227,116 a6,6 0 0 1 4,-3"/><path d="M80,147 a4,4 0 0 1 3,-2"/></g>
+</svg>
+    </div>
+    <figcaption><span class="lv">幼年态 · Lv.1</span><h3 class="nm">泡泡</h3><p class="st">身高 0.25 m · 体重 2.1 kg</p>
+     <p>抱着自己吐出的第一颗泡泡不撒手，泡泡破了会哭。头顶的卷毛像一朵小浪花。</p></figcaption>
+   </figure>
+
+   <div class="ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+   <figure>
+    <div class="pic">
+<svg viewBox="0 0 320 300" style="--ol:#173456" role="img" aria-label="浪鳍：直立的青年水獭，耳朵和前臂长出鳍，正举手挥动，尾巴末端是鱼鳍">
+<defs>
+<path id="otB" d="M126,266 C116,232 118,190 132,168 C142,154 178,154 188,168 C202,190 204,232 194,266 Z"/>
+<clipPath id="otBc"><use href="#otB"/></clipPath>
+<path id="otH" d="M160,82 C194,82 210,104 208,128 C206,152 186,166 160,166 C134,166 114,152 112,128 C110,104 126,82 160,82 Z"/>
+<clipPath id="otHc"><use href="#otH"/></clipPath>
+</defs>
+<ellipse cx="180" cy="277" rx="80" ry="8" fill="#0f2c45" opacity=".16"/>
+<g transform="translate(160 276) scale(.9) translate(-160 -276)">
+ <path class="s" fill="#7ee0e6" d="M244,238 C238,220 242,202 254,188 C256,204 264,212 278,214 C270,226 258,234 244,238 Z"/>
+ <path class="t" stroke-width="2" d="M250,230 C252,216 256,206 260,200 M254,232 C260,224 266,220 272,218"/>
+ <path class="s" fill="#3279b3" d="M184,254 C214,262 238,254 248,232 L256,238 C250,264 220,278 186,272 Z"/>
+ <path class="s" fill="#7ee0e6" d="M204,150 C218,144 232,148 240,158 C228,162 214,162 202,160 Z"/>
+ <path class="s" fill="#4fa3d9" d="M182,176 C196,166 204,148 206,132 C207,124 219,124 220,132 C220,152 210,176 192,194 Z"/>
+ <circle class="s" cx="213" cy="124" r="10" fill="#4fa3d9"/>
+ <circle cx="209" cy="122" r="2.4" fill="#ff9e96"/><circle cx="214" cy="119" r="2.4" fill="#ff9e96"/><circle cx="218" cy="123" r="2.4" fill="#ff9e96"/>
+ <ellipse class="s" cx="140" cy="270" rx="18" ry="8" fill="#4fa3d9"/>
+ <ellipse class="s" cx="182" cy="270" rx="18" ry="8" fill="#4fa3d9"/>
+ <use href="#otB" fill="#3279b3"/>
+ <g clip-path="url(#otBc)">
+  <ellipse cx="152" cy="208" rx="46" ry="66" fill="#4fa3d9"/>
+  <path fill="#eaf7ff" d="M140,268 C134,236 138,200 146,186 C152,180 168,180 174,186 C182,200 186,236 180,268 Z"/>
+  <path d="M146,214 q7,-5 14,0 t14,0 M146,232 q7,-5 14,0 t14,0" fill="none" stroke="#b9e3fb" stroke-width="2.5" stroke-linecap="round"/>
+ </g>
+ <use href="#otB" class="o"/>
+ <path class="t" d="M134,266v-5M142,266v-5M178,266v-5M186,266v-5"/>
+ <path class="s" fill="#7ee0e6" d="M124,196 C110,196 100,204 96,214 C106,216 116,212 124,206 Z"/>
+ <path class="s" fill="#4fa3d9" d="M134,178 C120,194 118,212 128,220 C134,224 142,220 144,212 C144,204 142,196 144,190 Z"/>
+ <circle class="s" cx="128" cy="90" r="8" fill="#3e8fc8"/><circle class="s" cx="192" cy="90" r="8" fill="#3e8fc8"/>
+ <path class="s" fill="#7ee0e6" d="M120,118 C104,118 92,110 84,96 C92,98 97,95 99,91 C103,97 108,97 112,94 C114,101 118,105 124,107 Z"/>
+ <path class="s" fill="#7ee0e6" d="M200,118 C216,118 228,110 236,96 C228,98 223,95 221,91 C217,97 212,97 208,94 C206,101 202,105 196,107 Z"/>
+ <path class="t" stroke-width="2" d="M94,100 C102,106 110,110 118,112 M224,100 C218,106 210,110 202,112"/>
+ <path class="s" fill="#4fa3d9" d="M146,86 C142,66 156,50 176,50 C172,58 174,66 182,70 C172,72 168,78 170,86 Z"/>
+ <use href="#otH" fill="#3279b3"/>
+ <g clip-path="url(#otHc)">
+  <ellipse cx="154" cy="118" rx="56" ry="44" fill="#4fa3d9"/>
+  <ellipse cx="134" cy="98" rx="16" ry="6" transform="rotate(-25 134 98)" fill="#8fd0f5"/>
+ </g>
+ <use href="#otH" class="o"/>
+ <path class="s" fill="#eaf7ff" d="M138,136 C138,126 150,122 160,127 C170,122 182,126 182,136 C182,150 170,156 160,151 C150,156 138,150 138,136 Z"/>
+ <ellipse cx="134" cy="112" rx="8.5" ry="10.5" fill="#10243d"/><ellipse cx="134" cy="117" rx="5.5" ry="3.8" fill="#2f7fc0"/>
+ <circle cx="131" cy="108" r="3.4" fill="#fff"/><circle cx="137" cy="117" r="1.6" fill="#fff"/>
+ <ellipse cx="186" cy="112" rx="8.5" ry="10.5" fill="#10243d"/><ellipse cx="186" cy="117" rx="5.5" ry="3.8" fill="#2f7fc0"/>
+ <circle cx="183" cy="108" r="3.4" fill="#fff"/><circle cx="189" cy="117" r="1.6" fill="#fff"/>
+ <path class="o" stroke-width="3" d="M124,98 L132,95 M196,98 L188,95"/>
+ <path fill="#173456" d="M152,128 Q160,123 168,128 Q165,135 160,136 Q155,135 152,128 Z"/>
+ <path class="s" stroke-width="2.5" fill="#7a2030" d="M149,141 Q160,158 171,141 Q160,146 149,141 Z"/>
+ <path fill="#ff7a8a" d="M154,148 Q160,155 166,148 Q160,150 154,148 Z"/>
+ <path class="t" stroke-width="2" d="M136,136 L116,132 M136,143 L117,146 M184,136 L204,132 M184,143 L203,146"/>
+</g>
+<g fill="#8fd8f7" stroke="#2f86c4" stroke-width="2"><path d="M246,92 C252,100 254,104 254,108 a8,8 0 0 1 -16,0 C238,104 240,100 246,92 Z"/><path d="M270,128 C274,133 275,136 275,138 a5,5 0 0 1 -10,0 C265,136 266,133 270,128 Z"/><path d="M80,120 C84,125 85,128 85,130 a5,5 0 0 1 -10,0 C75,128 76,125 80,120 Z"/></g>
+</svg>
+    </div>
+    <figcaption><span class="lv">青年态 · Lv.18</span><h3 class="nm">浪鳍</h3><p class="st">身高 0.8 m · 体重 9 kg</p>
+     <p>耳朵和前臂长出了鳍，能逆着溪流游上瀑布。见到人会站起来使劲挥手。</p></figcaption>
+   </figure>
+
+   <div class="ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+   <figure>
+    <div class="pic">
+<svg viewBox="0 0 320 300" style="--ol:#123050" role="img" aria-label="潮冠：高挑的成熟水獭，背后流动着活水鬃毛，举着一颗旋转的水球，额头有珊瑚色宝石">
+<defs>
+<path id="oaB" d="M124,268 C112,226 112,170 126,136 C134,118 182,118 192,136 C206,170 206,226 196,268 Z"/>
+<clipPath id="oaBc"><use href="#oaB"/></clipPath>
+<path id="oaH" d="M158,54 C188,54 204,74 202,96 C200,118 182,132 158,132 C134,132 116,118 114,96 C112,74 128,54 158,54 Z"/>
+<clipPath id="oaHc"><use href="#oaH"/></clipPath>
+<linearGradient id="oaMg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b6f3ff"/><stop offset="1" stop-color="#2f97dd"/></linearGradient>
+<radialGradient id="oaO" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#9fe6ff"/><stop offset="1" stop-color="#2a8bd6"/></radialGradient>
+</defs>
+<ellipse cx="182" cy="277" rx="96" ry="9" fill="#0f2c45" opacity=".18"/>
+<g>
+ <path class="s" fill="url(#oaMg)" opacity=".92" d="M150,58 C186,40 224,62 226,100 C228,134 214,160 226,196 C234,210 248,214 258,206 C252,226 226,230 210,214 C196,198 196,172 198,150 C190,168 184,182 186,202 C170,184 176,150 184,124 C190,104 184,80 166,72 Z"/>
+ <path d="M210,84 C214,106 210,128 206,146 M218,170 C220,186 228,198 240,204" fill="none" stroke="#e6fbff" stroke-width="3" stroke-linecap="round"/>
+ <path class="s" fill="#7ee0e6" d="M272,196 C264,176 268,152 284,136 C284,154 292,166 308,172 C296,180 284,188 278,200 Z"/>
+ <path class="t" stroke-width="2" d="M280,190 C280,174 284,160 288,152 M284,194 C290,184 298,178 304,176"/>
+ <path class="s" fill="#2a6aa3" d="M184,256 C222,266 262,256 276,226 C282,212 282,198 276,188 L286,190 C294,214 288,246 266,262 C242,278 210,278 186,272 Z"/>
+ <path d="M210,266 C236,266 258,256 272,238" fill="none" stroke="#3d8fd0" stroke-width="4" stroke-linecap="round"/>
+ <path class="s" fill="#7ee0e6" d="M226,114 C240,110 254,116 260,128 C246,130 234,128 222,126 Z"/>
+ <path class="s" fill="#3d8fd0" d="M186,140 C204,128 218,108 222,88 C224,80 236,80 238,88 C238,112 224,140 200,162 Z"/>
+ <ellipse class="s" cx="138" cy="271" rx="20" ry="8" fill="#3d8fd0"/>
+ <ellipse class="s" cx="184" cy="271" rx="20" ry="8" fill="#3d8fd0"/>
+ <use href="#oaB" fill="#2a6aa3"/>
+ <g clip-path="url(#oaBc)">
+  <ellipse cx="150" cy="192" rx="46" ry="80" fill="#3d8fd0"/>
+  <path fill="#e3f4ff" d="M140,266 C132,226 134,176 144,154 C150,144 170,144 176,154 C186,176 188,226 180,266 Z"/>
+  <path d="M146,182 q7,-5 14,0 t14,0 M144,204 q8,-5 16,0 t16,0 M144,226 q8,-5 16,0 t16,0" fill="none" stroke="#b4dcf5" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M120,170 C126,176 128,184 124,190 M196,176 C190,182 190,190 194,196" fill="none" stroke="#9fe6ff" stroke-width="3" stroke-linecap="round"/>
+ </g>
+ <use href="#oaB" class="o"/>
+ <path class="t" d="M130,268v-5M138,268v-5M146,268v-5M176,268v-5M184,268v-5M192,268v-5"/>
+ <path class="s" fill="#7ee0e6" d="M112,192 C98,190 86,196 82,206 C92,208 104,206 114,202 Z"/>
+ <path class="s" fill="#3d8fd0" d="M126,146 C110,168 104,196 108,216 C110,224 122,224 124,216 C126,196 132,178 140,164 Z"/>
+ <circle class="s" cx="130" cy="62" r="8" fill="#2a6aa3"/><circle class="s" cx="186" cy="62" r="8" fill="#2a6aa3"/>
+ <path class="s" fill="#7ee0e6" d="M120,94 C100,94 84,84 74,66 C84,70 91,66 93,59 C99,69 106,69 110,64 C112,74 118,81 126,84 Z"/>
+ <path class="s" fill="#7ee0e6" d="M196,94 C216,94 232,84 242,66 C232,70 225,66 223,59 C217,69 210,69 206,64 C204,74 198,81 190,84 Z"/>
+ <path class="t" stroke-width="2" d="M86,70 C96,80 106,86 118,89 M101,68 C106,76 112,80 121,84 M230,70 C220,80 210,86 198,89 M215,68 C210,76 204,80 195,84"/>
+ <use href="#oaH" fill="#2a6aa3"/>
+ <g clip-path="url(#oaHc)">
+  <ellipse cx="152" cy="88" rx="50" ry="40" fill="#3d8fd0"/>
+  <ellipse cx="136" cy="68" rx="14" ry="5" transform="rotate(-20 136 68)" fill="#86cdf3"/>
+ </g>
+ <use href="#oaH" class="o"/>
+ <path class="s" stroke-width="2.5" fill="#ff8a7a" d="M158,60 L165,69 L158,78 L151,69 Z"/>
+ <path d="M156,64 L158,62" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+ <path class="s" fill="#e3f4ff" d="M140,108 C140,99 150,96 158,100 C166,96 176,99 176,108 C176,120 166,124 158,120 C150,124 140,120 140,108 Z"/>
+ <ellipse cx="141" cy="90" rx="7" ry="8.5" fill="#0d2238"/><ellipse cx="141" cy="94" rx="4.6" ry="3.2" fill="#2f7fc0"/><circle cx="138.5" cy="87" r="2.8" fill="#fff"/>
+ <ellipse cx="175" cy="90" rx="7" ry="8.5" fill="#0d2238"/><ellipse cx="175" cy="94" rx="4.6" ry="3.2" fill="#2f7fc0"/><circle cx="172.5" cy="87" r="2.8" fill="#fff"/>
+ <path class="o" stroke-width="3" d="M131,86 C135,80 147,80 150,85 M166,85 C169,80 181,80 185,86"/>
+ <path fill="#123050" d="M151,101 Q158,96 165,101 Q162,107 158,108 Q154,107 151,101 Z"/>
+ <path class="t" d="M158,108V112M152,113 Q155,116 158,112 Q161,116 164,113"/>
+ <path class="t" stroke-width="2" d="M138,108 L112,102 M138,114 L113,118 M178,108 L204,102 M178,114 L203,118"/>
+ <circle cx="240" cy="62" r="25" fill="url(#oaO)" class="s"/>
+ <path d="M226,64 C226,52 240,46 250,54 C258,60 252,72 242,70 C236,69 236,62 242,60" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+ <path d="M220,48 C214,40 216,30 224,26 M262,78 C270,82 274,90 270,98" fill="none" stroke="#7ee0e6" stroke-width="2.5" stroke-linecap="round"/>
+ <circle class="s" cx="230" cy="86" r="10" fill="#3d8fd0"/>
+</g>
+<g fill="#8fd8f7" stroke="#2f86c4" stroke-width="2"><path d="M70,170 C75,177 77,181 77,184 a7,7 0 0 1 -14,0 C63,181 65,177 70,170 Z"/><path d="M290,100 C294,105 295,108 295,110 a5,5 0 0 1 -10,0 C285,108 286,105 290,100 Z"/></g>
+</svg>
+    </div>
+    <figcaption><span class="lv">成熟态 · Lv.36</span><h3 class="nm">潮冠</h3><p class="st">身高 1.4 m · 体重 28 kg</p>
+     <p>背后流动着一道活水鬃毛，手心的水球能映出远方的海。传说它游过的河流不会干涸。</p></figcaption>
+   </figure>
+
+  </div>
+ </div>
+</section>
+
+<!-- ======================= 草：芽鹿 ======================= -->
+<section class="band sp grass">
+ <div class="wrap">
+  <div class="hd"><h2>芽鹿</h2><span class="tag">草属性</span>
+   <p>栖息在晨雾森林里的小鹿。头顶的嫩芽会长成鹿角，春天开满花。成年个体背上的光斑在夜里像萤火一样发亮。</p></div>
+  <div class="row">
+
+   <figure>
+    <div class="pic">
+<svg viewBox="0 0 320 300" style="--ol:#4b2e1c" role="img" aria-label="芽芽：大脑袋的幼年小鹿，背上有白色斑点，头顶长着两片嫩叶">
+<defs>
+<path id="dbB" d="M130,200 C132,184 154,178 178,180 C202,182 216,192 216,210 C216,228 202,236 178,236 C154,236 134,230 130,216 Z"/>
+<clipPath id="dbBc"><use href="#dbB"/></clipPath>
+<path id="dbL1" d="M136,222 L134,264 C134,272 146,272 146,264 L150,226 Z"/>
+<path id="dbL2" d="M154,228 L154,264 C154,270 164,270 164,264 L166,228 Z"/>
+<path id="dbL3" d="M194,218 C208,220 212,234 208,244 L208,264 C208,272 196,272 196,264 L194,244 C188,238 188,226 194,218 Z"/>
+<path id="dbL4" d="M208,226 L214,262 C214,270 224,268 222,262 L216,226 Z"/>
+<clipPath id="dbS"><rect x="0" y="258" width="320" height="40"/></clipPath>
+<path id="dbH" d="M140,96 C172,96 188,118 186,142 C184,160 174,170 164,176 C160,190 150,198 140,198 C130,198 120,190 116,176 C106,170 96,160 94,142 C92,118 108,96 140,96 Z"/>
+<clipPath id="dbHc"><use href="#dbH"/></clipPath>
+<path id="dbE1" d="M102,126 C84,118 66,122 56,134 C70,144 90,146 106,140 Z"/>
+<path id="dbE2" d="M178,126 C196,118 214,122 224,134 C210,144 190,146 174,140 Z"/>
+<clipPath id="dbEc"><use href="#dbE1"/><use href="#dbE2"/></clipPath>
+</defs>
+<ellipse cx="168" cy="275" rx="66" ry="8" fill="#1f3415" opacity=".18"/>
+<g transform="translate(160 272) scale(.82) translate(-160 -272)">
+ <use href="#dbL2" fill="#b37040"/><use href="#dbL2" fill="#4b2e1c" clip-path="url(#dbS)"/><use href="#dbL2" class="o"/>
+ <use href="#dbL4" fill="#b37040"/><use href="#dbL4" fill="#4b2e1c" clip-path="url(#dbS)"/><use href="#dbL4" class="o"/>
+ <path class="s" fill="#fff3df" d="M212,194 C220,184 232,186 232,194 C232,202 220,206 212,204 Z"/>
+ <use href="#dbB" fill="#b37040"/>
+ <g clip-path="url(#dbBc)">
+  <ellipse cx="170" cy="196" rx="50" ry="24" fill="#d9975a"/>
+  <ellipse cx="176" cy="240" rx="38" ry="10" fill="#fff3df"/>
+  <g fill="#fff3df"><ellipse cx="172" cy="190" rx="5" ry="3.5"/><ellipse cx="190" cy="187" rx="4.5" ry="3"/><ellipse cx="204" cy="196" rx="4" ry="3"/><ellipse cx="184" cy="201" rx="4" ry="3"/><ellipse cx="198" cy="210" rx="3.5" ry="2.5"/></g>
+ </g>
+ <use href="#dbB" class="o"/>
+ <use href="#dbL3" fill="#d9975a"/><use href="#dbL3" fill="#4b2e1c" clip-path="url(#dbS)"/><use href="#dbL3" class="o"/>
+ <use href="#dbL1" fill="#d9975a"/><use href="#dbL1" fill="#4b2e1c" clip-path="url(#dbS)"/><use href="#dbL1" class="o"/>
+ <use href="#dbE1" fill="#d9975a"/><use href="#dbE2" fill="#d9975a"/>
+ <g clip-path="url(#dbEc)">
+  <path fill="#ffc9c0" d="M100,131 C86,126 74,128 66,134 C76,140 90,141 102,137 Z"/>
+  <path fill="#ffc9c0" d="M180,131 C194,126 206,128 214,134 C204,140 190,141 178,137 Z"/>
+ </g>
+ <use href="#dbE1" class="o"/><use href="#dbE2" class="o"/>
+ <path d="M140,100 C140,92 141,86 140,78" fill="none" stroke="#4b2e1c" stroke-width="8" stroke-linecap="round"/>
+ <path d="M140,100 C140,92 141,86 140,78" fill="none" stroke="#6fb84a" stroke-width="3.5" stroke-linecap="round"/>
+ <path class="s" fill="#7cc94f" d="M140,82 C130,66 114,66 106,74 C114,86 130,88 140,82 Z"/>
+ <path class="t" stroke-width="1.8" d="M138,81 C128,77 118,74 110,74"/>
+ <path class="s" fill="#93d862" d="M140,80 C150,62 168,58 178,64 C170,78 154,84 140,80 Z"/>
+ <path class="t" stroke-width="1.8" d="M142,79 C152,72 164,66 174,64"/>
+ <use href="#dbH" fill="#b37040"/>
+ <g clip-path="url(#dbHc)">
+  <ellipse cx="134" cy="136" rx="52" ry="46" fill="#d9975a"/>
+  <ellipse cx="116" cy="112" rx="16" ry="7" transform="rotate(-25 116 112)" fill="#f2c08a"/>
+  <path fill="#fff3df" d="M120,172 C124,160 156,160 160,172 C162,186 152,198 140,198 C128,198 118,186 120,172 Z"/>
+ </g>
+ <use href="#dbH" class="o"/>
+ <ellipse cx="121" cy="142" rx="10" ry="12" fill="#2a1a10"/><ellipse cx="121" cy="148" rx="6.5" ry="4" fill="#7a4a24"/>
+ <circle cx="117" cy="137" r="4.2" fill="#fff"/><circle cx="125" cy="148" r="1.8" fill="#fff"/>
+ <ellipse cx="159" cy="142" rx="10" ry="12" fill="#2a1a10"/><ellipse cx="159" cy="148" rx="6.5" ry="4" fill="#7a4a24"/>
+ <circle cx="155" cy="137" r="4.2" fill="#fff"/><circle cx="163" cy="148" r="1.8" fill="#fff"/>
+ <path class="t" d="M111,133 L106,129 M169,133 L174,129"/>
+ <ellipse cx="108" cy="164" rx="8" ry="4" fill="#ff7f6a" opacity=".35"/><ellipse cx="172" cy="164" rx="8" ry="4" fill="#ff7f6a" opacity=".35"/>
+ <ellipse cx="140" cy="176" rx="8" ry="5.5" fill="#3b2418"/><ellipse cx="137.5" cy="174.5" rx="2.5" ry="1.5" fill="#fff" opacity=".7"/>
+ <path class="t" d="M140,181.5V186M134,188 Q137,191 140,187 Q143,191 146,188"/>
+</g>
+<g fill="#93d862" stroke="#4b2e1c" stroke-width="1.6"><path d="M252,130 c6,-8 14,-8 18,-6 c-4,6 -10,10 -18,6 Z"/><path d="M70,190 c4,-8 12,-10 16,-8 c-2,7 -9,11 -16,8 Z"/></g>
+</svg>
+    </div>
+    <figcaption><span class="lv">幼年态 · Lv.1</span><h3 class="nm">芽芽</h3><p class="st">身高 0.4 m · 体重 4.5 kg</p>
+     <p>出生时头顶就带着两片嫩叶，晒太阳会让叶子微微发亮。四条腿还走不太稳。</p></figcaption>
+   </figure>
+
+   <div class="ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+   <figure>
+    <div class="pic">
+<svg viewBox="0 0 320 300" style="--ol:#4b2e1c" role="img" aria-label="叶角：修长的青年鹿，长出了挂着叶片的小鹿角，尾巴是一片叶子">
+<defs>
+<path id="dtB" d="M126,176 C130,158 156,150 186,152 C214,154 232,166 232,186 C232,204 216,214 190,214 C164,216 142,210 132,200 C126,194 124,186 126,176 Z"/>
+<clipPath id="dtBc"><use href="#dtB"/></clipPath>
+<path id="dtL1" d="M130,190 C128,206 134,222 136,236 L134,264 C134,272 146,272 146,264 L148,232 C150,218 152,206 152,196 Z"/>
+<path id="dtL2" d="M152,200 L156,232 L156,262 C156,270 166,270 166,262 L166,230 L166,204 Z"/>
+<path id="dtL3" d="M198,172 C226,170 238,194 228,214 C224,222 222,230 224,240 L226,264 C226,272 214,272 214,264 L210,240 C202,228 188,206 198,172 Z"/>
+<path id="dtL4" d="M222,196 C236,206 238,222 236,236 L240,262 C240,270 230,270 230,262 L224,236 Z"/>
+<clipPath id="dtS"><rect x="0" y="256" width="320" height="40"/></clipPath>
+<path id="dtH" d="M100,86 C116,78 138,82 144,98 C148,110 144,122 136,128 C128,136 116,140 104,142 C94,144 84,142 80,136 C76,130 80,124 84,120 C86,110 90,92 100,86 Z"/>
+<clipPath id="dtHc"><use href="#dtH"/></clipPath>
+<path id="dtE1" d="M94,94 C80,84 66,84 56,90 C66,100 80,104 96,102 Z"/>
+<path id="dtE2" d="M134,92 C148,82 164,82 174,88 C164,98 148,102 136,102 Z"/>
+<clipPath id="dtEc"><use href="#dtE1"/><use href="#dtE2"/></clipPath>
+</defs>
+<ellipse cx="182" cy="275" rx="80" ry="8" fill="#1f3415" opacity=".18"/>
+<g transform="translate(166 272) scale(.92) translate(-166 -272)">
+ <use href="#dtL2" fill="#a96a3a"/><use href="#dtL2" fill="#4b2e1c" clip-path="url(#dtS)"/><use href="#dtL2" class="o"/>
+ <use href="#dtL4" fill="#a96a3a"/><use href="#dtL4" fill="#4b2e1c" clip-path="url(#dtS)"/><use href="#dtL4" class="o"/>
+ <path class="s" fill="#6cbd45" d="M228,170 C240,156 256,154 268,158 C260,172 246,180 230,182 Z"/>
+ <path class="t" stroke-width="1.8" d="M232,176 C244,170 254,164 264,160"/>
+ <path class="s" fill="#d08a50" d="M106,118 C114,140 118,162 128,184 L162,170 C152,150 140,130 134,112 Z"/>
+ <use href="#dtB" fill="#a96a3a"/>
+ <g clip-path="url(#dtBc)">
+  <ellipse cx="174" cy="170" rx="64" ry="28" fill="#d08a50"/>
+  <ellipse cx="186" cy="220" rx="52" ry="12" fill="#fff3df"/>
+  <g fill="#fff3df"><ellipse cx="182" cy="162" rx="4.5" ry="3"/><ellipse cx="200" cy="160" rx="4" ry="3"/><ellipse cx="214" cy="168" rx="3.5" ry="2.5"/></g>
+ </g>
+ <use href="#dtB" class="o"/>
+ <use href="#dtL3" fill="#d08a50"/><use href="#dtL3" fill="#4b2e1c" clip-path="url(#dtS)"/><use href="#dtL3" class="o"/>
+ <use href="#dtL1" fill="#d08a50"/><use href="#dtL1" fill="#4b2e1c" clip-path="url(#dtS)"/><use href="#dtL1" class="o"/>
+ <path class="s" fill="#fff3df" d="M116,138 C108,154 112,172 124,182 C130,170 132,154 128,140 Z"/>
+ <use href="#dtE1" fill="#d08a50"/><use href="#dtE2" fill="#d08a50"/>
+ <g clip-path="url(#dtEc)">
+  <path fill="#ffc9c0" d="M90,96 C80,90 70,90 62,92 C70,98 80,100 92,99 Z"/>
+  <path fill="#ffc9c0" d="M138,96 C148,90 160,88 168,90 C160,96 150,99 140,99 Z"/>
+ </g>
+ <use href="#dtE1" class="o"/><use href="#dtE2" class="o"/>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M122,86 C124,74 128,64 134,54 M128,66 C136,62 142,56 146,48 M106,86 C104,74 100,64 94,56 M100,68 C94,64 90,58 88,50" stroke="#4b2e1c" stroke-width="9"/>
+  <path d="M122,86 C124,74 128,64 134,54 M128,66 C136,62 142,56 146,48 M106,86 C104,74 100,64 94,56 M100,68 C94,64 90,58 88,50" stroke="#f0dcb4" stroke-width="4.5"/>
+ </g>
+ <path class="s" stroke-width="2.5" fill="#7cc94f" d="M134,56 C128,44 130,34 138,28 C142,38 142,48 134,56 Z"/>
+ <path class="s" stroke-width="2.5" fill="#93d862" d="M146,50 C148,38 156,32 166,32 C164,42 156,48 146,50 Z"/>
+ <path class="s" stroke-width="2.5" fill="#93d862" d="M94,58 C86,48 84,38 88,30 C96,38 98,48 94,58 Z"/>
+ <path class="s" stroke-width="2.5" fill="#7cc94f" d="M88,52 C80,46 74,38 74,28 C82,32 88,40 88,52 Z"/>
+ <use href="#dtH" fill="#a96a3a"/>
+ <g clip-path="url(#dtHc)">
+  <ellipse cx="112" cy="104" rx="40" ry="30" fill="#d08a50"/>
+  <ellipse cx="104" cy="92" rx="12" ry="5" transform="rotate(-20 104 92)" fill="#ecb27c"/>
+  <path fill="#fff3df" d="M76,132 C92,130 108,128 120,132 C126,134 132,134 138,128 C130,140 116,146 102,146 C90,146 80,140 76,134 Z"/>
+ </g>
+ <use href="#dtH" class="o"/>
+ <ellipse cx="122" cy="106" rx="7.5" ry="9" fill="#2a1a10"/><ellipse cx="122" cy="110" rx="4.8" ry="3.2" fill="#7a4a24"/>
+ <circle cx="119.5" cy="102" r="3" fill="#fff"/><circle cx="125" cy="110" r="1.4" fill="#fff"/>
+ <path class="o" stroke-width="3" d="M113,100 C117,95 127,95 131,100 L135,97"/>
+ <ellipse cx="98" cy="103" rx="5.5" ry="7.5" fill="#2a1a10"/><circle cx="96.5" cy="100" r="2.2" fill="#fff"/>
+ <path class="o" stroke-width="2.6" d="M92,98 C95,94 102,94 104,98"/>
+ <ellipse cx="81" cy="131" rx="5.5" ry="4.5" fill="#3b2418"/>
+ <path class="t" d="M88,138 C94,140 100,140 106,138"/>
+</g>
+<g fill="#93d862" stroke="#4b2e1c" stroke-width="1.6"><path d="M268,96 c6,-8 14,-8 18,-6 c-4,6 -10,10 -18,6 Z"/><path d="M44,150 c4,-8 12,-10 16,-8 c-2,7 -9,11 -16,8 Z"/><path d="M290,200 c5,-7 12,-8 16,-6 c-3,6 -9,9 -16,6 Z"/></g>
+</svg>
+    </div>
+    <figcaption><span class="lv">青年态 · Lv.18</span><h3 class="nm">叶角</h3><p class="st">身高 1.0 m · 体重 26 kg</p>
+     <p>新生的鹿角上长出叶片，会随季节变色。尾巴是一片能感知风向的叶子。</p></figcaption>
+   </figure>
+
+   <div class="ar" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+
+   <figure>
+    <div class="pic">
+<svg viewBox="0 0 320 300" style="--ol:#3e2616" role="img" aria-label="森冠：高大的成熟雄鹿，巨大的鹿角上长满树叶和粉色花朵，胸前有一圈苔藓鬃毛，背上有发光的斑点">
+<defs>
+<path id="daB" d="M118,170 C124,148 154,138 190,140 C226,142 248,156 248,180 C248,202 228,214 196,214 C164,216 138,210 126,198 C118,190 116,180 118,170 Z"/>
+<clipPath id="daBc"><use href="#daB"/></clipPath>
+<path id="daL1" d="M122,186 C120,204 126,222 128,238 L126,266 C126,276 140,276 140,266 L142,234 C144,218 146,204 146,192 Z"/>
+<path id="daL2" d="M146,198 L150,232 L150,264 C150,274 162,274 162,264 L162,230 L162,202 Z"/>
+<path id="daL3" d="M204,164 C236,160 252,188 240,212 C236,222 232,232 234,242 L236,266 C236,276 222,276 222,266 L218,242 C208,228 192,200 204,164 Z"/>
+<path id="daL4" d="M232,190 C250,200 254,222 250,238 L254,264 C254,274 242,274 242,266 L236,238 Z"/>
+<clipPath id="daS"><rect x="0" y="258" width="320" height="40"/></clipPath>
+<path id="daH" d="M92,58 C108,50 130,54 136,70 C140,82 136,94 128,100 C120,108 108,112 96,114 C86,116 76,114 72,108 C68,102 72,96 76,92 C78,82 82,64 92,58 Z"/>
+<clipPath id="daHc"><use href="#daH"/></clipPath>
+<path id="daE1" d="M86,66 C72,56 56,56 46,62 C56,72 72,76 88,74 Z"/>
+<path id="daE2" d="M126,64 C140,54 156,54 166,60 C156,70 140,74 128,74 Z"/>
+<clipPath id="daEc"><use href="#daE1"/><use href="#daE2"/></clipPath>
+<path id="daA" d="M116,58 C118,44 124,32 134,22 C142,14 152,10 164,8 M124,38 C116,30 112,22 112,12 M134,22 C134,14 136,8 140,4 M150,12 C156,18 160,24 170,26 M98,58 C92,46 86,36 76,28 C68,22 60,20 50,20 M88,40 C90,30 90,22 86,12 M76,28 C74,20 70,14 64,8 M62,22 C56,28 50,30 42,32"/>
+<g id="daF"><g fill="#ffa8c6" stroke="#3e2616" stroke-width="1.4"><circle cx="0" cy="-5" r="4.4"/><circle cx="4.8" cy="-1.5" r="4.4"/><circle cx="2.9" cy="4" r="4.4"/><circle cx="-2.9" cy="4" r="4.4"/><circle cx="-4.8" cy="-1.5" r="4.4"/></g><circle r="2.6" fill="#ffe066"/></g>
+<path id="daLf" d="M0,0 C-6,-7 -6,-16 0,-22 C6,-16 6,-7 0,0 Z"/>
+<radialGradient id="daG"><stop offset="0" stop-color="#f6ffd8"/><stop offset=".45" stop-color="#d4f59a" stop-opacity=".9"/><stop offset="1" stop-color="#b6ec6a" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="184" cy="277" rx="86" ry="9" fill="#1f3415" opacity=".2"/>
+<g transform="translate(180 276) scale(.9) translate(-180 -276)">
+ <use href="#daL2" fill="#9e6233"/><use href="#daL2" fill="#3e2616" clip-path="url(#daS)"/><use href="#daL2" class="o"/>
+ <use href="#daL4" fill="#9e6233"/><use href="#daL4" fill="#3e2616" clip-path="url(#daS)"/><use href="#daL4" class="o"/>
+ <use href="#daLf" class="s" stroke-width="2.5" fill="#4f9a36" transform="translate(244 164) rotate(62)"/>
+ <use href="#daLf" class="s" stroke-width="2.5" fill="#6cbd45" transform="translate(244 160) rotate(90)"/>
+ <use href="#daLf" class="s" stroke-width="2.5" fill="#86cf58" transform="translate(242 158) rotate(118)"/>
+ <path class="s" fill="#c9874e" d="M94,100 C102,126 108,152 120,178 L160,162 C148,138 134,114 126,94 Z"/>
+ <use href="#daB" fill="#9e6233"/>
+ <g clip-path="url(#daBc)">
+  <ellipse cx="180" cy="160" rx="72" ry="30" fill="#c9874e"/>
+  <ellipse cx="192" cy="220" rx="58" ry="12" fill="#fff0d6"/>
+ </g>
+ <use href="#daB" class="o"/>
+ <g fill="url(#daG)"><circle cx="178" cy="150" r="9"/><circle cx="198" cy="147" r="8"/><circle cx="216" cy="152" r="8"/><circle cx="232" cy="162" r="7"/><circle cx="190" cy="164" r="6"/><circle cx="210" cy="168" r="6"/></g>
+ <g fill="#fbffe8"><circle cx="178" cy="150" r="2.6"/><circle cx="198" cy="147" r="2.4"/><circle cx="216" cy="152" r="2.4"/><circle cx="232" cy="162" r="2"/><circle cx="190" cy="164" r="2"/><circle cx="210" cy="168" r="2"/></g>
+ <use href="#daL3" fill="#c9874e"/><use href="#daL3" fill="#3e2616" clip-path="url(#daS)"/><use href="#daL3" class="o"/>
+ <use href="#daL1" fill="#c9874e"/><use href="#daL1" fill="#3e2616" clip-path="url(#daS)"/><use href="#daL1" class="o"/>
+ <path class="s" fill="#5fae46" d="M96,118 Q100,108 109,113 Q114,104 123,110 Q130,104 134,115 C146,132 156,150 158,168 Q158,178 149,180 Q143,190 134,184 Q124,192 118,182 Q107,183 106,172 Q95,170 96,160 C88,148 88,130 96,118 Z"/>
+ <path d="M100,132 C104,142 110,150 118,156 M112,166 C120,170 130,172 140,170 M126,126 C132,136 138,146 146,156" fill="none" stroke="#8fd36a" stroke-width="3" stroke-linecap="round"/>
+ <use href="#daF" transform="translate(110 150) scale(.8)"/>
+ <use href="#daF" transform="translate(140 164) scale(.7)"/>
+ <use href="#daE1" fill="#c9874e"/><use href="#daE2" fill="#c9874e"/>
+ <g clip-path="url(#daEc)">
+  <path fill="#ffc9b8" d="M82,68 C72,62 62,62 54,64 C62,70 72,72 84,72 Z"/>
+  <path fill="#ffc9b8" d="M130,68 C140,62 150,60 158,62 C150,68 140,71 132,71 Z"/>
+ </g>
+ <use href="#daE1" class="o"/><use href="#daE2" class="o"/>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <use href="#daA" stroke="#3e2616" stroke-width="11"/>
+  <use href="#daA" stroke="#f1dfb8" stroke-width="6.5"/>
+ </g>
+ <use href="#daLf" class="s" stroke-width="2.2" fill="#6cbd45" transform="translate(128 30) rotate(-60)"/>
+ <use href="#daLf" class="s" stroke-width="2.2" fill="#86cf58" transform="translate(146 14) rotate(30)"/>
+ <use href="#daLf" class="s" stroke-width="2.2" fill="#4f9a36" transform="translate(118 46) rotate(50)"/>
+ <use href="#daLf" class="s" stroke-width="2.2" fill="#86cf58" transform="translate(82 34) rotate(40)"/>
+ <use href="#daLf" class="s" stroke-width="2.2" fill="#6cbd45" transform="translate(66 22) rotate(-50)"/>
+ <use href="#daLf" class="s" stroke-width="2.2" fill="#4f9a36" transform="translate(94 50) rotate(-40)"/>
+ <use href="#daF" transform="translate(164 8)"/>
+ <use href="#daF" transform="translate(112 12) scale(.85)"/>
+ <use href="#daF" transform="translate(170 26) scale(.75)"/>
+ <use href="#daF" transform="translate(50 20)"/>
+ <use href="#daF" transform="translate(86 12) scale(.85)"/>
+ <use href="#daF" transform="translate(42 32) scale(.75)"/>
+ <use href="#daH" fill="#9e6233"/>
+ <g clip-path="url(#daHc)">
+  <ellipse cx="106" cy="76" rx="40" ry="30" fill="#c9874e"/>
+  <ellipse cx="98" cy="64" rx="12" ry="5" transform="rotate(-20 98 64)" fill="#e6aa6e"/>
+  <path fill="#fff0d6" d="M68,106 C84,104 100,102 112,106 C118,108 126,108 132,102 C124,114 110,120 96,120 C84,120 74,114 68,108 Z"/>
+ </g>
+ <use href="#daH" class="o"/>
+ <use href="#daLf" fill="#8fd36a" transform="translate(104 74) scale(.42)"/>
+ <path fill="#2a1a10" d="M110,79 C112,71 124,69 128,77 C125,85 114,87 110,79 Z"/>
+ <ellipse cx="119.5" cy="80" rx="4" ry="2.8" fill="#7a4a24"/><circle cx="117" cy="75.5" r="2.2" fill="#fff"/>
+ <path class="o" stroke-width="3" d="M108,78 C111,68 125,66 130,75 L134,72"/>
+ <path fill="#2a1a10" d="M86,75 C88,69 96,68 99,74 C97,80 89,81 86,75 Z"/><circle cx="91.5" cy="72.5" r="1.7" fill="#fff"/>
+ <path class="o" stroke-width="2.6" d="M85,74 C88,66 97,65 101,72"/>
+ <ellipse cx="73" cy="104" rx="5.5" ry="4.5" fill="#2a1a10"/>
+ <path class="t" d="M80,112 C86,114 92,114 98,112"/>
+</g>
+<g fill="url(#daG)"><circle cx="276" cy="110" r="8"/><circle cx="40" cy="140" r="7"/><circle cx="292" cy="60" r="6"/></g>
+<g fill="#fbffe8"><circle cx="276" cy="110" r="2.2"/><circle cx="40" cy="140" r="2"/><circle cx="292" cy="60" r="1.8"/></g>
+</svg>
+    </div>
+    <figcaption><span class="lv">成熟态 · Lv.36</span><h3 class="nm">森冠</h3><p class="st">身高 1.8 m · 体重 120 kg</p>
+     <p>鹿角在春天开满花，背上的光斑夜里像萤火。它走过的地方会冒出新芽。</p></figcaption>
+   </figure>
+
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap"><p>角色、名字和数据均为虚构。每张图都是一段几十到一百多行的 SVG 代码，用路径、裁剪和渐变画出明暗、描边和高光。</p></div>
+</footer>
+
+</body>
+</html>
